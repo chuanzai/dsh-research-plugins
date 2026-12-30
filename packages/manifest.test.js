@@ -13,7 +13,7 @@ for (const dir of packages) {
 
   describe(pkg.name, () => {
     it("declares the supported DSH range in engines.dsh", () => {
-      assert.equal(pkg.engines?.dsh, ">=0.3.0-rc.4 <0.4.0-0");
+      assert.equal(pkg.engines?.dsh, ">=0.3.0-rc.4 <0.5.0-0");
       for (const [dep, range] of Object.entries(pkg.peerDependencies ?? {})) {
         if (dep.startsWith("@deepseek-ai/dsh")) assert.equal(range, pkg.engines.dsh, dep);
       }
